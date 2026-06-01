@@ -1,0 +1,38 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.exe
+*.msi
+
+# PyInstaller spec backups (keep main one)
+!weather_app.spec
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+Desktop.ini
+Thumbs.db
+ehthumbs.db
+*.DS_Store
+
+# Environment / secrets
+.env
+weather_config.json
+
+# Project specific
+dist.zip
